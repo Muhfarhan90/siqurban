@@ -45,7 +45,7 @@
     <hr color="black" style="width: 100%;margin-top:2px">
 
     <h4 class="text-center">
-        LAPORAN KEUANGAN PANITIA HARI RAYA IDUL ADHA 1446 H/2025 M
+        LAPORAN KEUANGAN PANITIA HARI RAYA IDUL ADHA 1447 H/2026 M
     </h4>
     <br>
     <h5><b>A. PEMASUKAN</b></h5>
@@ -114,22 +114,23 @@
         </tr>
     </table>
     <br><br>
-    <b>NB : Sisa saldo dimasukkan ke kotak infaq Langgar Wakaf Nurul Huda</b>
+    <b>NB : Sesuai kesepakatan rapat, kekurangan uang diambil dari kas Langgar Wakaf Nurul Huda</b>
     <br><br>
     <div class="row justify-content-center text-center">
         <div class="col">
-            <p style="margin-top: 125px"><b>Mengetahui,</b> <br> Ketua</p>
-            <br><br>
-            <p><b>Rifky Ardiono P</b></p>
-        </div>
-        <div class="col">
-        </div>
-        <div class="col">
-            <p>Surabaya, 27 Juni 2025 <br> Panitia Hari Raya Idul Adha</p>
-            <p style="margin-top:-20px">Bendahara</p><br>
-            <p><b>Agus Syaiful</b></p>
-            <p style="margin-top:10px">Pengurus Takmir Langgar Wakaf <br> Nurul Huda</p><br>
+            <br>
+            <p>Ketua</p><br>
             <p><b>Ust. Kelik Gunarto</b></p>
+        </div>
+        <div class="col">
+            <p style="margin-top:110px">Ketua Yayasan LWNH A/n Pengurus Takmir <br></p><br>
+            <p><b>Sutarni</b></p>
+            {{-- <p>Ketua Yayasan LWNH</p> --}}
+        </div>
+        <div class="col">
+            <p>Panitia Hari Raya Idul Adha</p>
+            <p style="margin-top:-20px">Bendahara</p><br>
+            <p><b>Alfan Firman R</b></p>
         </div>
     </div>
 
@@ -137,18 +138,18 @@
         <div class="line-group d-flex justify-content-center">
           <div class="line-header" style="border: 0.3px black solid;height: 0px; width: 100%;"></div>
         </div>
-        <p> <b> <i>Contoct Person</i></b>  :  Agus Syaiful – 085334408866, Sutarni – 0818512596, 
+        <p> <b> <i>Contoct Person</i></b>  :  Agus Syaiful – 085334408866, Sutarni – 0818512596,
           Muhammad Muchtarul Hanif - 087745758128
         </p>
       </div> --}}
 
     <div class="ttd">
-        <img src="{{ asset('') }}assets/img/signature/ttdrifky.png" alt="" width="120px"
-            style="margin-top: -170px; margin-left:60px">
-        <img src="{{ asset('assets/img/signature/ttdsyaiful.png') }}" alt="" width="120px"
-            style="margin-top: -410px; margin-left:580px">
-        <img src="{{ asset('assets/img/signature/ttdkelik2.png') }}" alt="" width="100px"
-            style="margin-top: -230px; margin-left:580px">
+        <img src="{{ asset('assets/img/signature/ttdkelik2.png') }}" alt="" width="110px"
+            style="margin-top: -350px; margin-left:55px">
+        <img src="{{ asset('assets/img/signature/ttdalfan.png') }}" alt="" width="100px"
+            style="margin-top: -440px; margin-left:600px">
+        <img src="{{ asset('assets/img/signature/ttdsutar.png') }}" alt="" width="100px"
+            style="margin-top: -230px; margin-left:340px">
     </div>
 
 
